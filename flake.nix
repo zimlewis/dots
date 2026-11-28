@@ -11,6 +11,9 @@
 			url = "github:danth/stylix";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
+		zalo = {
+			url = "github:VN-Linux-Family/zalo-for-linux";
+		};
 		sonora.url = "github:sonorahq/sonora/nightly";
 	};
 

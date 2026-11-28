@@ -101,6 +101,8 @@
 			pkgs.matcha
 			pkgs.motrix
 
+			self'.packages.zalo
+
 			pkgs.fluent-icon-theme
 			pkgs.gnome-disk-utility
 			pkgs.baobab
@@ -117,5 +119,6 @@
 	perSystem = { config, self', inputs', pkgs, system, ... }: {
 		# packages.zen-browser = inputs'.zen-browser.packages.default;
 		# packages.limusic = inputs'.limusic.packages.default;
+		packages.zalo = inputs'.zalo.packages.default;
 	};
 }
