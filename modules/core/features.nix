@@ -17,6 +17,7 @@
 			vencord
 			zed
 			sonora
+			vicinae
 
 			extra
 		];

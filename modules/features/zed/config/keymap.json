@@ -50,7 +50,13 @@
     "bindings": {
       "space f f": "file_finder::Toggle",
       "space l f": "text_finder::Toggle",
-
+      "space e": [
+        "task::Spawn",
+        {
+          "task_name": "lf",
+          "reveal_target": "center"
+        }
+      ]
     },
     "unbind": {
       "ctrl-j": "workspace::ToggleBottomDock",
@@ -73,7 +79,8 @@
     "context": "vim_mode == visual",
     "bindings": {
       ">": "editor::Indent",
-      "<": "editor::Outdent"
+      "<": "editor::Outdent",
+      "shift-s": "vim::PushAddSurrounds"
     }
   },
   {

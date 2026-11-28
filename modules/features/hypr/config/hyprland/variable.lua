@@ -1,6 +1,5 @@
 Terminal    = 'alacritty'
 FileManager = 'nautilus'
-Menu        = 'rofi -show drun'
+Menu        = 'vicinae toggle'
 Browser     = 'librewolf'
 Home        = os.getenv('HOME')
-

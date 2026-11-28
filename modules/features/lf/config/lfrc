@@ -3,8 +3,8 @@ map . set hidden!
 map D trash
 map p :paste; clear
 
-# Custom mapping
 map a push :mktouch<space>
+map <enter> pick
 
 # Custom command
 cmd trash %gio trash "$fx"
@@ -16,4 +16,9 @@ cmd mktouch %{{
 		*/) mkdir -p "$1" ;;
 		*)  mkdir -p "$(dirname "$1")" && touch "$1" ;;
 	esac
+}}
+
+cmd pick &{{
+    printf "%s" "$fx" > /tmp/lf-pick
+    lf -remote "send $id quit"
 }}

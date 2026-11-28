@@ -23,7 +23,7 @@
 			pkgs.hyprland
 			pkgs.hyprshot
 			pkgs.hyprpicker
-			pkgs.rofi
+			# pkgs.rofi
 			pkgs.awww
 			pkgs.hyprshutdown
 		];
