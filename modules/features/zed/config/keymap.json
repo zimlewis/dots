@@ -84,7 +84,16 @@
           "task_name": "lf",
           "reveal_target": "center"
         }
-      ]
+      ],
+      "ctrl-j": "editor::AddSelectionBelow",
+      "ctrl-k": "editor::AddSelectionAbove",
+    }
+  },
+  {
+  	"context": "vim_mode == visual",
+   	"bindings": {
+	    "ctrl-j": "editor::MoveLineDown",
+	    "ctrl-k": "editor::MoveLineUp",
     }
   },
   {
