@@ -21,9 +21,13 @@
       "alt-l": "workspace::ActivatePaneRight",
       "alt-k": "workspace::ActivatePaneUp",
       "alt-j": "workspace::ActivatePaneDown",
+      "l": "vim::WrappingRight",
+      "h": "vim::WrappingLeft",
     },
     "unbind": {
       "ctrl-j": "vim::Down",
+      "l": "vim::Right",
+      "h": "vim::Left",
     }
   },
   {
@@ -39,10 +43,17 @@
     }
   },
   {
-    "context": "Editor && showing_completions",
+    "context": "Editor && menu",
     "bindings": {
       "ctrl-j": "editor::ContextMenuNext",
-      "ctrl-k": "editor::ContextMenuPrevious"
+      "ctrl-k": "editor::ContextMenuPrevious",
+    }
+  },
+  {
+  	"context": "Editor && !menu && vim_mode == normal",
+   	"bindings": {
+    	"ctrl-j": "editor::AddSelectionBelow",
+     	"ctrl-k": "editor::AddSelectionAbove"
     }
   },
   {
@@ -85,8 +96,6 @@
           "reveal_target": "center"
         }
       ],
-      "ctrl-j": "editor::AddSelectionBelow",
-      "ctrl-k": "editor::AddSelectionAbove",
     }
   },
   {
