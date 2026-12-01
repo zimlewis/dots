@@ -7,6 +7,8 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "inline_code_actions": false,
+  "restore_on_startup": "launchpad",
   "hard_tabs": true,
   "cli_default_open_behavior": "new_window",
   "debugger": {
