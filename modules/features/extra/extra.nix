@@ -44,6 +44,7 @@
 			enable = true;
 			defaultApplications = let
 				image = "imv.desktop";
+
 				video = "mpv.desktop";
 			in {
 				  # images
@@ -86,7 +87,10 @@
 			pkgs.fastfetch
 			pkgs.eza
 			pkgs.wl-clipboard
-			pkgs.qutebrowser
+			pkgs.opencode
+			(pkgs.qutebrowser.overridePythonAttrs (old: {
+				dependencies = (old.dependencies or []) ++ [ pkgs.python3Packages.adblock ];
+			}))
 			pkgs.proton-vpn-cli
 			pkgs.woomer
 			pkgs.feishin

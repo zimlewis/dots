@@ -10,8 +10,42 @@
     // File finder, command palette, and other pickers/menus
     "context": "Picker",
     "bindings": {
-      "alt-j": "menu::SelectNext",
-      "alt-k": "menu::SelectPrevious"
+      "ctrl-j": "menu::SelectNext",
+      "ctrl-k": "menu::SelectPrevious"
+    }
+  },
+  {
+    "context": "TextFinder || TextFinder > Picker > Editor || TextFinder > Picker > menu",
+    "bindings": {
+      "ctrl-j": "menu::SelectNext",
+      "ctrl-k": "menu::SelectPrevious",
+      "alt-j": "pane::SplitDown",
+      "alt-k": "pane::SplitUp",
+      "alt-h": "pane::SplitLeft",
+      "alt-l": "pane::SplitRight"
+    },
+    "unbind": {
+      "ctrl-j": "pane::SplitDown",
+      "ctrl-k": "pane::SplitUp",
+      "ctrl-h": "pane::SplitLeft",
+      "ctrl-l": "pane::SplitRight"
+    }
+  },
+  {
+    "context": "FileFinder || FileFinder > Picker > Editor || FileFinder > Picker > menu",
+    "bindings": {
+      "ctrl-j": "menu::SelectNext",
+      "ctrl-k": "menu::SelectPrevious",
+      "alt-j": "pane::SplitDown",
+      "alt-k": "pane::SplitUp",
+      "alt-h": "pane::SplitLeft",
+      "alt-l": "pane::SplitRight"
+    },
+    "unbind": {
+      "ctrl-j": "pane::SplitDown",
+      "ctrl-k": "pane::SplitUp",
+      "ctrl-h": "pane::SplitLeft",
+      "ctrl-l": "pane::SplitRight"
     }
   },
   {
@@ -158,5 +192,5 @@
     "unbind": {
       ";": "vim::HelixCollapseSelection"
     }
-  }
+  },
 ]
